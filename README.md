@@ -23,3 +23,6 @@ $ npm run generate
 ```
 
 For detailed explanation on how things work, checkout the [Nuxt.js docs](https://github.com/nuxt/nuxt.js).
+
+
+> 本项目已收录到 [practice · Nuxt 博客](https://github.com/imgwho/practice/tree/master/_projects/frontend/nuxt-blog)。此仓库保留原始版本和提交记录。
